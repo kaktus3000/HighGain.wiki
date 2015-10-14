@@ -10,7 +10,7 @@ A recorded impulse reponse waveform is shown below
 The frequency response can be determined by FFT, but can also be derived by actually running the FIR on sine waves generated for several frequencies and calculating the RMS value. actually running the filters provides a somewhat higher resolution and needs less brainpower.
 ![derived spl graph](https://raw.githubusercontent.com/kaktus3000/HighGain/master/documentation/fir/recorded_spl.png)
 
-Comparison to the frequency responses provided by the manufacturers of speaker and mic shows an almost perfect match in midrange and high frequency response and a boosted low frequency range due to the proximity effect.
+Comparison to the frequency responses provided by the manufacturers of speaker and mic shows an almost perfect match in midrange and high frequency response. Differences in the high mid range around 3kHz may be caused due to membrane partials not recorded by the closely placed mic. The boosted low frequency range due to the proximity effect is clearly shown.
 
 The figure below displays the addition of manufacturer frequency response graphs for speaker and mic.
 ![manufacturer data](https://raw.githubusercontent.com/kaktus3000/HighGain/master/documentation/fir/manufacturer.png)
