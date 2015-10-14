@@ -1,7 +1,7 @@
-#Introduction
+##Introduction
 Cabinet simulation is usually based on impulse response filters. Theory provides IIR and FIR filters, FIR filters are computationally more efficient due to the parallel multiplication scheme used. Another useful property of FIR filters is that they resemble a wave file of the actual impulse response and can be recorded as such.
 
-#Data Acquisition
+##Data Acquisition
 For simulation the actual hardware (Vintage 30 speaker cab and SM57 mic obviously) was measured using an impulse generator. To actually record anything useful, a lot of mic gain has to be applied. The impulse consisted of a 10us pulse of 40 volts.
 
 A recorded impulse reponse waveform is shown below
