@@ -17,5 +17,6 @@ Documentation of underlying concepts used can be found here:
 - [Saturation](https://github.com/kaktus3000/HighGain/wiki/Saturation)
 - [Cabinet Simulation](https://github.com/kaktus3000/HighGain/wiki/Cabinet-Simulation)
 - [Tone stack](https://github.com/kaktus3000/HighGain/wiki/Tone-stack)
+- [Shelving low pass](https://github.com/kaktus3000/HighGain/wiki/Shelving-low-pass)
 
 
