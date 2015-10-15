@@ -8,13 +8,18 @@ The simplest type of filter has just two parameters:
 ## Electrical calculation
 The basic circuit for this type of filter is shown below.
 
-
+![circuit](https://raw.githubusercontent.com/kaktus3000/HighGain/master/documentation/shelf/circuit.png)
 
 A continuous time model was derived and parameters were identified. Electrical component values can be calculated using the following formulae:
+- R2 = R1
+- R3 = R1 * (G - 1)
+- C = ![cap formula](https://raw.githubusercontent.com/kaktus3000/HighGain/master/documentation/shelf/cap_formula.png)
 
-A value for R1 has to be chosen. For the usual OPs a value of 4k7 is a good choice.
+A value for R1 has to be chosen. For the usual OPs a value of 4k7 is a good choice. In the circuit above a value of 33k was chosen to achieve optimum response with standard cap and resistor values.
 
 ## Simulation
 Discrete time was achieved by the using the matched transformation. The resulting first order filter can be run with a direct form I implementation.
 
-The graph below displays the filter transfer function.
+The graph below displays the transfer function of the circuit above. It is tuned for f=300Hz and G=2 (=6dB).
+
+![transfer function](https://raw.githubusercontent.com/kaktus3000/HighGain/master/documentation/shelf/transfer_function.png)
